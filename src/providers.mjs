@@ -1,0 +1,26 @@
+// Services with a public status feed that a browser may read. Everything but Google Cloud uses the Statuspage format.
+const page = (id, name, host, group) => ({ id, name, group, url: `https://${host}`, api: `https://${host}/api/v2` });
+export const PROVIDERS = [
+  { id: 'gcp', name: 'Google Cloud', group: 'Cloud', url: 'https://status.cloud.google.com', api: 'https://status.cloud.google.com/incidents.json', kind: 'gcp' },
+  page('digitalocean', 'DigitalOcean', 'status.digitalocean.com', 'Cloud'),
+  page('cloudflare', 'Cloudflare', 'www.cloudflarestatus.com', 'Cloud'),
+  page('vercel', 'Vercel', 'www.vercel-status.com', 'Cloud'),
+  page('netlify', 'Netlify', 'www.netlifystatus.com', 'Cloud'),
+  page('github', 'GitHub', 'www.githubstatus.com', 'Code and delivery'),
+  page('atlassian', 'Atlassian', 'status.atlassian.com', 'Code and delivery'),
+  page('circleci', 'CircleCI', 'status.circleci.com', 'Code and delivery'),
+  page('docker', 'Docker', 'www.dockerstatus.com', 'Code and delivery'),
+  page('npm', 'npm', 'status.npmjs.org', 'Code and delivery'),
+  page('jfrog', 'JFrog', 'status.jfrog.io', 'Code and delivery'),
+  page('hashicorp', 'HashiCorp', 'status.hashicorp.com', 'Code and delivery'),
+  page('grafana', 'Grafana Cloud', 'status.grafana.com', 'Observability and security'),
+  page('newrelic', 'New Relic', 'status.newrelic.com', 'Observability and security'),
+  page('sentry', 'Sentry', 'status.sentry.io', 'Observability and security'),
+  page('snyk', 'Snyk', 'status.snyk.io', 'Observability and security'),
+  page('mongodb', 'MongoDB Atlas', 'status.mongodb.com', 'Data and messaging'),
+  page('elastic', 'Elastic Cloud', 'status.elastic.co', 'Data and messaging'),
+  page('confluent', 'Confluent Cloud', 'status.confluent.cloud', 'Data and messaging'),
+  page('twilio', 'Twilio', 'status.twilio.com', 'Data and messaging'),
+  page('openai', 'OpenAI', 'status.openai.com', 'AI'),
+  page('anthropic', 'Anthropic', 'status.claude.com', 'AI'),
+];

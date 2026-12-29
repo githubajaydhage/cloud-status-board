@@ -1,0 +1,10 @@
+:root{--panel:#c3d1de;--plate:#e8eff5}
+#when{color:var(--soft)}.small{font-size:.9rem;color:var(--soft)}
+section{margin-top:2rem}section h2{margin-bottom:.7rem}
+.service{border-top:1px solid var(--line)}.service:first-child{border-top:0}
+.service summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1.4rem minmax(8rem,13rem) 1fr minmax(9rem,16rem);gap:.4rem 1rem;align-items:center;padding:.75rem 1.1rem}.service summary::-webkit-details-marker{display:none}.service summary:hover{background:var(--panel)}
+.service b{font-size:1.05rem}.said{color:var(--soft)}.is-minor .said,.is-major .said,.is-critical .said{color:var(--ink);font-weight:700}
+.strip{display:grid;grid-template-columns:repeat(30,1fr);gap:2px;height:1.5rem}.strip i{background:var(--ok);opacity:.45;border-radius:1px;align-self:end;height:35%}.strip .maintenance{background:var(--flow);height:45%;opacity:1}.strip .minor{background:var(--warn);height:65%;opacity:1}.strip .major,.strip .critical{background:var(--bad);height:100%;opacity:1}
+.more{padding:.2rem 1.1rem 1.1rem 3.5rem}.more p:first-child{margin-top:0}.more article+article{margin-top:1rem}.more article p{margin-top:.25rem}
+.choosing .service summary{grid-template-columns:1.4rem 1fr}.choosing .said,.choosing .strip,.choosing .lamp{display:none}.service input{width:1.2rem;height:1.2rem;padding:0;accent-color:var(--ink)}
+@media(max-width:44rem){.service summary{grid-template-columns:1.4rem 1fr}.said,.strip{grid-column:2}.more{padding-left:1.1rem}}

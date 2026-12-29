@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cloud status board</title><meta name="description" content="Live status of the cloud, delivery, observability and data services a platform team depends on, on one page.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https:; img-src 'self' data:; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="ui.css"><link rel="stylesheet" href="style.css"><script type="module" src="app.mjs"></script></head>
+<body><header class="top"><span>Cloud status board</span><nav><a href="https://github.com/githubajaydhage/cloud-status-board">Code</a><a href="https://ajaydhage.pages.dev">Ajay Dhage</a></nav></header>
+<main><h1 id="headline" aria-live="polite">Asking the status pages</h1>
+<p>Is it us, or is it them? These are the services platform teams lean on, read live from their own status pages every minute. The strip shows the last 30 days.</p>
+<div class="row"><button type="button" id="now">Check now</button><button type="button" class="quiet" id="pick" aria-expanded="false">Choose services</button><button type="button" class="quiet" id="alert">Tell me when something changes</button><span id="when"></span></div>
+<div id="board"></div>
+<p class="small">AWS and Azure do not offer a feed that a web page may read. Open <a href="https://health.aws.amazon.com/health/status">AWS Health</a> and <a href="https://azure.status.microsoft/">Azure status</a> directly.</p>
+<noscript><p>This page needs JavaScript to read the status pages.</p></noscript></main>
+<footer><p>Nothing you do here is stored on a server. Your choice of services stays in this browser and in the link.</p></footer></body></html>

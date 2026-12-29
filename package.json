@@ -1,0 +1,9 @@
+{
+  "name": "cloud-status-board",
+  "version": "1.0.0",
+  "description": "Live status of the services a platform team depends on, on one page",
+  "type": "module",
+  "license": "MIT",
+  "author": "Ajay Dhage (https://ajaydhage.pages.dev)",
+  "scripts": { "test": "node --test", "build": "node build.mjs", "live": "node scripts/live.mjs" }
+}
