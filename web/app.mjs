@@ -44,6 +44,7 @@ async function refresh() {
   const results = [...watch].map(id => last.get(id)), text = summary(results), bad = results.filter(r => ['minor', 'major', 'critical'].includes(r.level)).length;
   $('headline').textContent = text; document.title = bad ? `${bad} with problems, cloud status board` : 'Cloud status board';
   $('when').textContent = `Checked at ${new Date().toLocaleTimeString()}`; $('now').disabled = false;
+  if (location.hash === '#picture') { $('headline').textContent = `${known.size} services on one page`; $('when').textContent = ''; document.querySelectorAll('.lamp, .said').forEach(x => { x.style.visibility = 'hidden'; }); } // for the link preview: no status that is old tomorrow
 }
 async function strips() { // a few at a time, these files are bigger
   const todo = [...rows.values()].filter(r => watch.has(r.p.id) && !r.strip.childElementCount);
